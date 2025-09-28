@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>$EMBER - The Creator's Flame on Solana</title>
+    <meta name="description" content="$EMBER is the memecoin built to tip, reward, and fund digital artists on the Solana blockchain. 0% Tax, 100% LP Locked. Join the creative revolution.">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* General Styles */
+        body { font-family: 'Roboto', sans-serif; margin: 0; padding: 0; background-color: #0d0d0d; color: #f0f0f0; line-height: 1.6; }
+        .container { max-width: 900px; margin: 0 auto; padding: 20px; }
+        .highlight { color: #00ff00; font-weight: bold; }
+        .btn { display: inline-block; background-color: #ff8c00; /* Dark Orange */ color: #fff; padding: 12px 25px; border-radius: 5px; text-decoration: none; font-weight: bold; margin: 10px; transition: background-color 0.3s ease, transform 0.2s ease; font-family: 'Press Start 2P', cursive; font-size: 0.8em; }
+        .btn:hover { background-color: #ff6347; /* Tomato */ transform: translateY(-3px); box-shadow: 0 5px 15px rgba(255, 140, 0, 0.5); }
+        
+        /* Header & Mascot Section */
+        header { background-color: #1a1a1a; padding: 40px 20px; text-align: center; border-bottom: 5px solid #ff4500; }
+        header img { width: 150px; height: 150px; border-radius: 50%; border: 4px solid #ff8c00; box-shadow: 0 0 20px rgba(255, 69, 0, 0.9); }
+        header h1 { font-family: 'Press Start 2P', cursive; color: #ff8c00; margin-top: 20px; font-size: 2.8em; text-shadow: 3px 3px #ff4500; }
+        header p { font-size: 1.2em; color: #ccc; max-width: 600px; margin: 15px auto; }
+        .countdown { font-family: 'Press Start 2P', cursive; font-size: 2.5em; color: #00ff00; margin-top: 30px; text-shadow: 2px 2px #00aa00; }
+        
+        /* Content Sections */
+        .section { padding: 60px 20px; text-align: center; border-bottom: 1px dashed #333; }
+        .section:last-of-type { border-bottom: none; }
+        .section h2 { font-family: 'Press Start 2P', cursive; color: #ff4500; margin-bottom: 30px; font-size: 1.8em; text-shadow: 1px 1px #ff8c00; }
+        .section p { margin-bottom: 20px; font-size: 1.05em; }
+        .section ul { list-style: none; padding: 0; text-align: left; max-width: 500px; margin: 0 auto; }
+        .section ul li { background: #222; padding: 10px 15px; margin-bottom: 10px; border-left: 3px solid #ff8c00; }
+        
+        /* Footer */
+        footer { background-color: #1a1a1a; text-align: center; padding: 30px 20px; color: #aaa; font-size: 0.9em; border-top: 5px solid #ff4500; }
+        footer a { color: #ff8c00; text-decoration: none; }
+        footer a:hover { text-decoration: underline; }
+
+        /* Responsive adjustments */
+        @media (max-width: 600px) {
+            header h1 { font-size: 1.8em; }
+            .countdown { font-size: 1.5em; }
+            .section h2 { font-size: 1.4em; }
+            .btn { font-size: 0.7em; padding: 10px 20px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="YOUR_LOGO_URL_HERE" alt="Ember ($EMBER) Baby Dragon Logo">
+        <h1>$EMBER</h1>
+        <p>The smallest dragon with the biggest fire. The creative spark igniting the Solana art world.</p>
+        <div class="countdown" id="launch-countdown">LAUNCHING IN...</div>
+        </header>
+
+    <div class="container">
+        
+        <section id="utility" class="section">
+            <h2>The Ember Spark: Fueling the Creator Economy</h2>
+            <p>Ember is more than a memecoin; it's the native token for a decentralized creative network built on Solana. We're turning meme energy into real utility by supporting digital artists and community builders globally.</p>
+            
+            <p>The core utility of $EMBER is the <span class="highlight">currency of appreciation</span>:</p>
+            <ul>
+                <li><span class="highlight">Tipping & Rewards:</span> Use $EMBER to instantly reward great art, viral memes, and creative community contributions on Discord and Telegram.</li>
+                <li><span class="highlight">Ember Creator Grants:</span> A dedicated community wallet will be used to fund grants for talented digital artists, with governance decided by $EMBER holders (Ember DAO).</li>
+                <li><span class="highlight">Exclusive Access:</span> $EMBER will grant access to exclusive artist content, private contests, and collaborative NFT drops.</li>
+            </ul>
+        </section>
+
+        <section id="tokenomics" class="section">
+            <h2>Tokenomics: Pure Fire & Trust</h2>
+            <p>Our fair launch model ensures the artists and creators, not early insiders, are the ones who truly own the project.</p>
+            <ul>
+                <li><span class="highlight">Total Supply:</span> **100,000,000,000** ($100 Billion $EMBER)</li>
+                <li><span class="highlight">Taxes (Buy/Sell):</span> **0%** – No fees, no slippage tricks. Maximize trading volume and accessibility!</li>
+                <li><span class="highlight">Liquidity Pool (LP):</span> **100% Permanently Locked/Burned** – Deployed via a trustless model (Pump.fun) to guarantee security and prevent rug pulls.</li>
+                <li><span class="highlight">Creator Wallet:</span> A small, public allocation reserved for the future Ember Creator Grant Fund. **Transparency is our fire.**</li>
+            </ul>
+        </section>
+
+        <section id="roadmap" class="section">
+            <h2>Roadmap: Igniting the Art</h2>
+            <p>Ember's journey is clear: from a community spark to a decentralized art powerhouse.</p>
+            <ul>
+                <li><span class="highlight">Phase 1: Spark Ignition</span> - Fair launch, community building, viral meme spread, official social media establishment.</li>
+                <li><span class="highlight">Phase 2: Growing Ember</span> - Launch of the $EMBER Tipping Bot, First Official Art Contest, CEX listings exploration.</li>
+                <li><span class="highlight">Phase 3: Dragon's Reign</span> - Establishment of the Ember DAO, Funding of the first **Ember Creator Grants**, Solana art platform partnerships.</li>
+            </ul>
+        </section>
+        
+        <section id="community" class="section">
+            <h2>Join the Ember Army!</h2>
+            <p>The strength of Ember lies in its community of passionate creators and collectors. Join the fastest-growing fire on Solana!</p>
+            
+            <a href="https://x.com/EmberToken" target="_blank" class="btn">Twitter/X</a>
+            <a href="https://t.me/EmberOfficial" target="_blank" class="btn">Telegram</a>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 $EMBER. Built with Fire on Solana. <br> Always Do Your Own Research (DYOR).</p>
+    </footer>
+
+    <script>
+        // Set the date we're counting down to (Sunday, October 5, 2025, 12:00 PM CDT)
+        var countDownDate = new Date("Oct 5, 2025 12:00:00 CDT").getTime();
+
+        // Update the count down every 1 second
+        var x = setInterval(function() {
+            var now = new Date().getTime();
+            var distance = countDownDate - now;
+
+            // Time calculations for days, hours, minutes and seconds
+            var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            var countdownElement = document.getElementById("launch-countdown");
+            var headerElement = countdownElement.parentNode;
+
+            if (distance > 0) {
+                countdownElement.innerHTML = days + "d " + hours + "h " + minutes + "m " + seconds + "s ";
+            } else {
+                clearInterval(x);
+                countdownElement.innerHTML = "LAUNCH IS LIVE!";
+                
+                // Add a permanent trading button after launch
+                var launchBtn = document.createElement('a');
+                // *** LIVE DEX TRADING LINK (Replace this placeholder AFTER launch) ***
+                launchBtn.href = "YOUR_LIVE_DEX_TRADING_LINK_HERE"; 
+                launchBtn.target = "_blank";
+                launchBtn.className = "btn";
+                launchBtn.textContent = "TRADE $EMBER NOW!";
+                
+                // Only insert if it's not already there
+                if (!document.querySelector('.btn[href*="LIVE_DEX_TRADING"]')) {
+                    headerElement.appendChild(launchBtn);
+                }
+            }
+        }, 1000);
+    </script>
+</body>
+</html>
